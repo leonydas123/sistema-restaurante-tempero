@@ -1,0 +1,29 @@
+{
+  "carnes": [
+    "Panelada",
+    "Assado de Panela",
+    "Costela",
+    "Chambaril",
+    "Frango Grelhado",
+    "Peixe Frito"
+  ],
+  "tipos_arroz": [
+    "Arroz com feijão de caldo",
+    "Arroz misturado / arroz baião",
+    "Sem feijão"
+  ],
+  "acompanhamentos_padrao": [
+    "Salada",
+    "Macarrão",
+    "Farofa"
+  ],
+  "preco_marmita": 20.00,
+  "precos_sucos": {
+    "Acerola - Copo (300 ml)": 7.00,
+    "Acerola - Jarra (1 L)": 14.00,
+    "Cajá - Copo (300 ml)": 9.00,
+    "Cajá - Jarra (1 L)": 18.00,
+    "Maracujá - Copo (300 ml)": 10.00,
+    "Maracujá - Jarra (1 L)": 20.00
+  }
+}
